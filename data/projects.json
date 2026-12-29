@@ -1,0 +1,38 @@
+[
+  {
+    "id":"music-film-01",
+    "category":{"bn":"মিউজিক ভিডিও","en":"Music video"},
+    "title":{"bn":"মিউজিক ভিডিও প্রজেক্ট","en":"Music video project"},
+    "description":{"bn":"আপনার সম্পন্ন মিউজিক ভিডিওর নাম, বিবরণ ও YouTube লিংক এখানে বসান।","en":"Add the title, description and YouTube URL of a completed music video here."},
+    "image":"https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=85",
+    "youtubeUrl":"",
+    "tag":"Music video"
+  },
+  {
+    "id":"recording-02",
+    "category":{"bn":"স্টুডিও সেশন","en":"Studio session"},
+    "title":{"bn":"রেকর্ডিং ও মিউজিক প্রোডাকশন","en":"Recording & music production"},
+    "description":{"bn":"স্টুডিও সেশনের ছবি, ট্র্যাকের নাম এবং ভিডিও লিংক যোগ করুন।","en":"Add a studio session photo, track title and video link."},
+    "image":"https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1200&q=85",
+    "youtubeUrl":"",
+    "tag":"Studio"
+  },
+  {
+    "id":"short-film-03",
+    "category":{"bn":"শর্ট ফিল্ম","en":"Short film"},
+    "title":{"bn":"শর্ট ফিল্ম ও এডিটিং","en":"Short film & editing"},
+    "description":{"bn":"শর্ট ফিল্ম বা নাটকের প্রজেক্টের নিজস্ব থাম্বনেইল ও ভিডিও URL যুক্ত করুন।","en":"Add a custom thumbnail and video URL for a short film or drama project."},
+    "image":"https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85",
+    "youtubeUrl":"",
+    "tag":"Film"
+  },
+  {
+    "id":"social-cut-04",
+    "category":{"bn":"সোশ্যাল কনটেন্ট","en":"Social content"},
+    "title":{"bn":"শর্টস ও রিলস এডিট","en":"Shorts & reels edit"},
+    "description":{"bn":"রিলস, Shorts বা টিজারের প্রিভিউ এখানে দেখাতে পারবেন।","en":"Show a preview of a reel, Short or teaser here."},
+    "image":"https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=85",
+    "youtubeUrl":"",
+    "tag":"Short-form"
+  }
+]

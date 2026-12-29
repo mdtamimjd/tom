@@ -1,0 +1,274 @@
+{
+  "brand": {
+    "name": "AT Studio",
+    "tagline": {
+      "bn": "শব্দ থেকে গল্প, গল্প থেকে পরিচিতি।",
+      "en": "From sound to story, from story to identity."
+    },
+    "description": {
+      "bn": "মিউজিক প্রোডাকশন, ডিজিটাল রিলিজ এবং ভিজ্যুয়াল স্টোরিটেলিংয়ের জন্য আপনার ক্রিয়েটিভ পার্টনার।",
+      "en": "Your creative partner for music production, digital releases and visual storytelling."
+    }
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": {
+        "bn": "হোম",
+        "en": "Home"
+      },
+      "href": "index.html"
+    },
+    {
+      "id": "about",
+      "label": {
+        "bn": "আমাদের সম্পর্কে",
+        "en": "About"
+      },
+      "href": "about.html"
+    },
+    {
+      "id": "services",
+      "label": {
+        "bn": "সার্ভিস",
+        "en": "Services"
+      },
+      "href": "services.html"
+    },
+    {
+      "id": "portfolio",
+      "label": {
+        "bn": "পোর্টফোলিও",
+        "en": "Portfolio"
+      },
+      "href": "portfolio.html"
+    },
+    {
+      "id": "artists",
+      "label": {
+        "bn": "আর্টিস্ট",
+        "en": "For Artists"
+      },
+      "href": "artists.html"
+    },
+    {
+      "id": "pricing",
+      "label": {
+        "bn": "প্যাকেজ ও মূল্য",
+        "en": "Pricing"
+      },
+      "href": "pricing.html"
+    },
+    {
+      "id": "reviews",
+      "label": {
+        "bn": "রিভিউ",
+        "en": "Reviews"
+      },
+      "href": "reviews.html"
+    },
+    {
+      "id": "faq",
+      "label": {
+        "bn": "জিজ্ঞাসা",
+        "en": "FAQ"
+      },
+      "href": "faq.html"
+    }
+  ],
+  "hero": {
+    "eyebrow": {
+      "bn": "বাংলাদেশের ক্রিয়েটিভ মিউজিক পার্টনার",
+      "en": "Your creative music partner in Bangladesh"
+    },
+    "titleA": {
+      "bn": "তোমার সুর,",
+      "en": "Your sound,"
+    },
+    "titleB": {
+      "bn": "আমাদের গল্প।",
+      "en": "our story."
+    },
+    "copy": {
+      "bn": "গান রেকর্ডিং থেকে শুরু করে মিউজিক ভিডিও, পোস্ট-প্রোডাকশন ও ডিজিটাল প্ল্যাটফর্মে রিলিজ—এক ছাদের নিচে সম্পূর্ণ ক্রিয়েটিভ সাপোর্ট।",
+      "en": "From song recording to music videos, post-production and digital releases — complete creative support under one roof."
+    },
+    "primary": {
+      "bn": "প্রজেক্ট নিয়ে কথা বলুন",
+      "en": "Start a project"
+    },
+    "secondary": {
+      "bn": "আমাদের কাজ দেখুন",
+      "en": "Explore our work"
+    },
+    "image": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1800&q=88",
+    "imageAlt": {
+      "bn": "প্রফেশনাল মিউজিক রেকর্ডিং স্টুডিও",
+      "en": "Professional music recording studio"
+    }
+  },
+  "stats": [
+    {
+      "value": "360°",
+      "label": {
+        "bn": "ক্রিয়েটিভ সাপোর্ট",
+        "en": "Creative support"
+      }
+    },
+    {
+      "value": "70%",
+      "label": {
+        "bn": "গানের আয়ের শেয়ার*",
+        "en": "Song revenue share*"
+      }
+    },
+    {
+      "value": "1:1",
+      "label": {
+        "bn": "পার্সোনাল প্রজেক্ট কেয়ার",
+        "en": "Personal project care"
+      }
+    }
+  ],
+  "socials": [
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/",
+      "icon": "f"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/",
+      "icon": "▶"
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/",
+      "icon": "♪"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/",
+      "icon": "◎"
+    }
+  ],
+  "platforms": [
+    {
+      "name": "YouTube",
+      "icon": "▶",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "name": "Facebook",
+      "icon": "f",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "name": "TikTok",
+      "icon": "♪",
+      "url": "https://www.tiktok.com/"
+    },
+    {
+      "name": "Instagram",
+      "icon": "◎",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "name": "Spotify",
+      "icon": "≋",
+      "url": "https://open.spotify.com/"
+    },
+    {
+      "name": "Apple Music",
+      "icon": "♫",
+      "url": "https://music.apple.com/"
+    },
+    {
+      "name": "Amazon Music",
+      "icon": "a",
+      "url": "https://music.amazon.com/"
+    },
+    {
+      "name": "JioSaavn",
+      "icon": "S",
+      "url": "https://www.jiosaavn.com/"
+    }
+  ],
+  "contact": {
+    "phoneDisplay": "+880 1XXX-XXXXXX",
+    "phoneLink": "+8801XXXXXXXXX",
+    "email": "hello@atstudio.example",
+    "whatsapp": "8801XXXXXXXXX",
+    "location": {
+      "bn": "বাংলাদেশ",
+      "en": "Bangladesh"
+    },
+    "availability": {
+      "bn": "প্রজেক্ট ও বুকিংয়ের জন্য যোগাযোগ খোলা",
+      "en": "Open for project enquiries and bookings"
+    }
+  },
+  "footer": {
+    "note": {
+      "bn": "স্বপ্নের সাউন্ডকে বাস্তব প্রোডাকশনে রূপ দিতে পাশে আছি।",
+      "en": "Here to turn your sound and vision into a finished production."
+    },
+    "copyright": {
+      "bn": "সর্বস্বত্ব সংরক্ষিত।",
+      "en": "All rights reserved."
+    }
+  },
+  "payments": [
+    {
+      "id": "bkash",
+      "name": "bKash",
+      "number": "01XXXXXXXXX",
+      "accountType": {
+        "bn": "Personal / Merchant (তথ্য বসান)",
+        "en": "Personal / Merchant (add details)"
+      }
+    },
+    {
+      "id": "nagad",
+      "name": "Nagad",
+      "number": "01XXXXXXXXX",
+      "accountType": {
+        "bn": "Personal / Merchant (তথ্য বসান)",
+        "en": "Personal / Merchant (add details)"
+      }
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "number": "01XXXXXXXXX",
+      "accountType": {
+        "bn": "Personal / Merchant (তথ্য বসান)",
+        "en": "Personal / Merchant (add details)"
+      }
+    },
+    {
+      "id": "bank",
+      "name": {
+        "bn": "ব্যাংক ট্রান্সফার",
+        "en": "Bank transfer"
+      },
+      "number": "Account name: ADD NAME · A/C: ADD ACCOUNT · Bank: ADD BANK",
+      "accountType": {
+        "bn": "শাখা ও রাউটিং নম্বর JSON-এ যোগ করুন",
+        "en": "Add branch and routing number in JSON"
+      }
+    }
+  ],
+  "paymentNote": {
+    "bn": "পেমেন্টের আগে AT Studio থেকে লিখিত কোটেশন/ইনভয়েস নিশ্চিত করুন। নম্বর ও ব্যাংক তথ্য প্রকাশের আগে অবশ্যই নিজের সঠিক তথ্য বসাবেন। এই সাইটে লাইভ পেমেন্ট গেটওয়ে নেই।",
+    "en": "Please confirm a written quotation or invoice from AT Studio before paying. Replace all sample numbers and bank details with verified account information before publishing. This website does not process live payments."
+  },
+  "revenueNote": {
+    "bn": "যোগ্য গানের আয় থেকে শিল্পী/অধিকারীর জন্য ৭০% শেয়ার প্রস্তাব করা হয়। কোন আয়কে হিসাবের মধ্যে ধরা হবে, প্ল্যাটফর্ম ফি, রিপোর্টিং ও পেআউটের সময়—সবকিছু কাজ শুরুর আগে লিখিত চুক্তিতে নির্ধারিত হবে।",
+    "en": "A 70% share of eligible song revenue is proposed for the artist/rightsholder. Revenue definition, platform fees, reporting and payout timing must be agreed in writing before the project starts."
+  }
+}

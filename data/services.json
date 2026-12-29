@@ -1,0 +1,72 @@
+[
+  {
+    "id":"recording",
+    "number":"01",
+    "icon":"mic",
+    "title":{"bn":"গান রেকর্ডিং","en":"Song recording"},
+    "short":{"bn":"ভোকাল, ডাবিং ও ভয়েস রেকর্ডিংয়ের জন্য যত্নসহকারে সাজানো সেশন।","en":"Carefully managed sessions for vocals, dubbing and voice recording."},
+    "description":{"bn":"আপনার কণ্ঠ ও পারফরম্যান্সকে পরিষ্কার, প্রাণবন্ত এবং রিলিজের উপযোগী করে তোলার জন্য রেকর্ডিং সাপোর্ট।","en":"Recording support to capture your performance clearly and prepare it for the next stage."},
+    "includes":{"bn":["রেকর্ডিং সেশন প্ল্যান","ভোকাল টেক ও বেসিক এডিট","প্রয়োজন অনুযায়ী ডিরেকশন","ফাইনাল ফাইল ডেলিভারি"],"en":["Recording session planning","Vocal takes and basic edits","Performance direction when needed","Final file delivery"]},
+    "image":"https://images.unsplash.com/photo-1598653222000-6b7b7a552625?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"music-production",
+    "number":"02",
+    "icon":"waveform",
+    "title":{"bn":"মিউজিক প্রোডাকশন","en":"Music production"},
+    "short":{"bn":"কম্পোজিশন, অ্যারেঞ্জমেন্ট ও সাউন্ড ডিজাইনে গানের নিজস্ব পরিচয়।","en":"Give your song its own identity through composition, arrangement and sound design."},
+    "description":{"bn":"আইডিয়া বা ডেমো থেকে পূর্ণাঙ্গ ট্র্যাক—মুড, জঁরা ও আপনার লক্ষ্য অনুযায়ী প্রোডাকশন।","en":"From an idea or demo to a complete track, shaped around your mood, genre and goals."},
+    "includes":{"bn":["কম্পোজিশন ও অ্যারেঞ্জমেন্ট","ইন্সট্রুমেন্ট / বিট প্রোগ্রামিং","সাউন্ড ডিজাইন","মিক্সিংয়ের জন্য প্রস্তুত সেশন"],"en":["Composition and arrangement","Instrument and beat programming","Sound design","Mix-ready session"]},
+    "image":"https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"mix-master",
+    "number":"03",
+    "icon":"sliders",
+    "title":{"bn":"মিক্সিং ও মাস্টারিং","en":"Mixing & mastering"},
+    "short":{"bn":"ব্যালান্সড, ডিটেইলড এবং প্ল্যাটফর্ম-রেডি ফাইনাল সাউন্ড।","en":"Balanced, detailed and platform-ready final sound."},
+    "description":{"bn":"প্রতিটি ইন্সট্রুমেন্টের জায়গা, ভোকালের স্বচ্ছতা এবং বিভিন্ন ডিভাইসে সুন্দর শোনার জন্য ফাইনাল টাচ।","en":"Final polish for instrument balance, vocal clarity and consistent playback across devices."},
+    "includes":{"bn":["ট্র্যাক ব্যালান্স ও প্রসেসিং","ভোকাল ক্লিনআপ","স্টেরিও ও লাউডনেস চেক","রিলিজ-রেডি ফাইল"],"en":["Track balance and processing","Vocal cleanup","Stereo and loudness checks","Release-ready files"]},
+    "image":"https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"music-video",
+    "number":"04",
+    "icon":"video",
+    "title":{"bn":"মিউজিক ভিডিও","en":"Music video"},
+    "short":{"bn":"গানের আবহের সঙ্গে মানানসই কনসেপ্ট, শুটিং ও পোস্ট-প্রোডাকশন।","en":"Concept, filming and post-production that match the mood of your song."},
+    "description":{"bn":"গল্প, লোকেশন, শট প্ল্যান এবং এডিটিং—আপনার গানের জন্য একটি সম্পূর্ণ ভিজ্যুয়াল অভিজ্ঞতা।","en":"A complete visual experience for your song, from story and location planning to editing."},
+    "includes":{"bn":["কনসেপ্ট ও স্টোরিবোর্ড","শুটিং পরিকল্পনা","ভিডিও এডিট ও কালার","সোশ্যাল কাটডাউন"],"en":["Concept and storyboard","Shoot planning","Video edit and colour","Social cut-downs"]},
+    "image":"https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"film-drama",
+    "number":"05",
+    "icon":"clapper",
+    "title":{"bn":"নাটক ও শর্ট ফিল্ম","en":"Drama & short films"},
+    "short":{"bn":"নাটক, শর্ট ফিল্ম ও ব্র্যান্ড স্টোরির জন্য প্রোডাকশন সহযোগিতা।","en":"Production support for drama, short films and branded stories."},
+    "description":{"bn":"স্ক্রিপ্ট ডেভেলপমেন্ট থেকে শুটিং, সাউন্ড ও ফাইনাল এডিট পর্যন্ত প্রয়োজনভিত্তিক সহযোগিতা।","en":"Flexible support from script development to filming, sound and final edit."},
+    "includes":{"bn":["প্রি-প্রোডাকশন পরিকল্পনা","শুটিং ও ডিরেকশন সাপোর্ট","সাউন্ড ডিজাইন","এডিটিং ও ফাইনাল এক্সপোর্ট"],"en":["Pre-production planning","Filming and direction support","Sound design","Editing and final export"]},
+    "image":"https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"editing-shorts",
+    "number":"06",
+    "icon":"scissors",
+    "title":{"bn":"ভিডিও এডিটিং ও শর্টস","en":"Video editing & shorts"},
+    "short":{"bn":"রিলস, শর্টস, টিজার ও লং-ফর্ম ভিডিওকে আরও আকর্ষণীয় করে তোলা।","en":"Make reels, shorts, teasers and long-form videos more engaging."},
+    "description":{"bn":"ফুটেজ থেকে ফাইনাল কাট—রিদম, সাবটাইটেল, কালার ও সাউন্ডসহ প্ল্যাটফর্ম অনুযায়ী এডিট।","en":"From raw footage to final cut, with pacing, captions, colour and sound tailored to each platform."},
+    "includes":{"bn":["রিলস / শর্টস এডিট","সাবটাইটেল ও মোশন টেক্সট","কালার ও অডিও ক্লিনআপ","সোশ্যাল মিডিয়া এক্সপোর্ট"],"en":["Reels and shorts edits","Captions and motion text","Colour and audio cleanup","Social platform exports"]},
+    "image":"https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=85"
+  },
+  {
+    "id":"distribution",
+    "number":"07",
+    "icon":"radio",
+    "title":{"bn":"ডিজিটাল মিউজিক রিলিজ","en":"Digital music release"},
+    "short":{"bn":"YouTube, Facebook, TikTok-সহ প্রাসঙ্গিক প্ল্যাটফর্মে রিলিজ সাপোর্ট।","en":"Release support across relevant platforms including YouTube, Facebook and TikTok."},
+    "description":{"bn":"রিলিজ প্রস্তুতি, মেটাডেটা, কনটেন্ট ফরম্যাট ও প্রকাশ-পরবর্তী গাইডলাইন।","en":"Release preparation, metadata, content formats and post-release guidance."},
+    "includes":{"bn":["রিলিজ চেকলিস্ট","মেটাডেটা প্রস্তুতি","প্ল্যাটফর্ম-উপযোগী ফরম্যাট","রিলিজ-পরবর্তী সাপোর্ট"],"en":["Release checklist","Metadata preparation","Platform-ready formats","Post-release support"]},
+    "image":"https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1000&q=85"
+  }
+]

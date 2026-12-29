@@ -1,0 +1,21 @@
+{
+  "title":{"bn":"আপনার প্রজেক্টের কথা বলুন","en":"Tell us about your project"},
+  "intro":{"bn":"গান রেকর্ড, মিউজিক রিলিজ, ভিডিও বা এডিটিং—আপনার আইডিয়াটি লিখুন। আমরা পরবর্তী ধাপ নিয়ে কথা বলব।","en":"Recording, music release, video or editing — tell us your idea and we will discuss the next step."},
+  "subjects":[
+    {"value":"song-recording","label":{"bn":"গান রেকর্ডিং","en":"Song recording"}},
+    {"value":"music-production","label":{"bn":"মিউজিক প্রোডাকশন / মিক্সিং","en":"Music production / mixing"}},
+    {"value":"music-release","label":{"bn":"গান পাবলিশ / ডিজিটাল রিলিজ","en":"Song publishing / digital release"}},
+    {"value":"music-video","label":{"bn":"মিউজিক ভিডিও","en":"Music video"}},
+    {"value":"drama-film","label":{"bn":"নাটক / শর্ট ফিল্ম","en":"Drama / short film"}},
+    {"value":"video-editing","label":{"bn":"ভিডিও এডিটিং / Shorts","en":"Video editing / shorts"}},
+    {"value":"other","label":{"bn":"অন্যান্য / কাস্টম প্রজেক্ট","en":"Other / custom project"}}
+  ],
+  "formLabels":{
+    "name":{"bn":"আপনার নাম","en":"Your name"},
+    "phone":{"bn":"ফোন নম্বর","en":"Phone number"},
+    "subject":{"bn":"কোন সার্ভিসটি প্রয়োজন?","en":"What service do you need?"},
+    "message":{"bn":"প্রজেক্ট সম্পর্কে কিছু লিখুন","en":"Tell us about your project"},
+    "submit":{"bn":"WhatsApp-এ পাঠান","en":"Send via WhatsApp"},
+    "privacy":{"bn":"সাবমিট করলে WhatsApp খুলবে। বার্তা পাঠাতে সেখানে Send চাপুন।","en":"Submitting opens WhatsApp. Press Send there to deliver your message."}
+  }
+}

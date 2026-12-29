@@ -1,0 +1,8 @@
+{
+  "notice":{"bn":"এগুলো শুধু ডিজাইন দেখানোর নমুনা রিভিউ। প্রকাশের আগে প্রকৃত ক্লায়েন্টের অনুমতি-প্রাপ্ত মতামত, নাম ও ছবি দিয়ে বদলে নিন।","en":"These are sample reviews for layout demonstration only. Replace them with genuine, permission-approved client feedback, names and photos before launch."},
+  "items":[
+    {"name":"Artist Name 01","role":{"bn":"স্বাধীন সংগীতশিল্পী · নমুনা","en":"Independent artist · sample"},"quote":{"bn":"রেকর্ডিং থেকে রিলিজ প্রস্তুতি পর্যন্ত পুরো প্রক্রিয়াটা গোছানো ছিল।","en":"The process felt organised from recording through release preparation."},"rating":5,"initials":"A"},
+    {"name":"Creator Name 02","role":{"bn":"কনটেন্ট ক্রিয়েটর · নমুনা","en":"Content creator · sample"},"quote":{"bn":"ভিডিও এডিটিং এবং ডেলিভারি নিয়ে যোগাযোগ ছিল সহজ ও পরিষ্কার।","en":"Communication around video editing and delivery was clear and easy."},"rating":5,"initials":"C"},
+    {"name":"Filmmaker Name 03","role":{"bn":"ফিল্মমেকার · নমুনা","en":"Filmmaker · sample"},"quote":{"bn":"আইডিয়াকে বাস্তব প্রোডাকশনে নিতে টিমের সহযোগিতা কাজে লেগেছে।","en":"The team's support helped take the idea into a finished production."},"rating":5,"initials":"F"}
+  ]
+}

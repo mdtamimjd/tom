@@ -1,0 +1,6 @@
+[
+  {"id":"new-artist","icon":"mic","title":{"bn":"নতুন শিল্পী","en":"Emerging artists"},"copy":{"bn":"প্রথম গান রেকর্ড, প্রোডাকশন ও রিলিজ করার জন্য ধাপে ধাপে সহযোগিতা।","en":"Step-by-step support to record, produce and release your first song."}},
+  {"id":"independent","icon":"sparkles","title":{"bn":"ইন্ডিপেন্ডেন্ট মিউজিশিয়ান","en":"Independent musicians"},"copy":{"bn":"নিজের সাউন্ড ও শ্রোতা তৈরি করতে প্রোডাকশন এবং ডিজিটাল রিলিজ সাপোর্ট।","en":"Production and digital release support to build your sound and audience."}},
+  {"id":"content-creator","icon":"video","title":{"bn":"কনটেন্ট ক্রিয়েটর","en":"Content creators"},"copy":{"bn":"নিয়মিত Shorts, Reels, মিউজিক ও ভিডিও কনটেন্ট তৈরির সহায়তা।","en":"Support for consistent shorts, reels, music and video content."}},
+  {"id":"filmmaker","icon":"clapper","title":{"bn":"নাটক ও ফিল্মমেকার","en":"Drama & filmmakers"},"copy":{"bn":"নাটক, শর্ট ফিল্ম ও মিউজিক ভিডিওর জন্য প্রোডাকশন ও পোস্ট-প্রোডাকশন।","en":"Production and post-production for drama, short films and music videos."}}
+]
